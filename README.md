@@ -129,6 +129,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 - [PageGuard](https://pageguard.org) - Free website health scanner that measures Core Web Vitals and suggests action plans. No signup required.
 - [Screpy](https://screpy.com/) - Track Core Web Vitals and page-speed changes across monitored pages.
 - [Betterloop](https://betterloopai.com/check) - Free website checker that ranks fixes and shows mobile and desktop PageSpeed Insights results. No signup required.
+- [12happy Uptime Monitor](https://wordpress.org/plugins/12happy-uptime-monitor/) - Free WordPress plugin that checks your site once from New York, Amsterdam and Tel Aviv and shows its response time, whether it is up and how many days its SSL certificate has left, with no account needed.
 
 ## Contributing
 
