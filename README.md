@@ -129,6 +129,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 - [PageGuard](https://pageguard.org) - Free website health scanner that measures Core Web Vitals and suggests action plans. No signup required.
 - [Screpy](https://screpy.com/) - Track Core Web Vitals and page-speed changes across monitored pages.
 - [Betterloop](https://betterloopai.com/check) - Free website checker that ranks fixes and shows mobile and desktop PageSpeed Insights results. No signup required.
+- [StructMint PageSpeed & Lighthouse CWV Auditor](https://apify.com/structmint/pagespeed-lighthouse-cwv-auditor) - Bulk mobile and desktop Google Lighthouse v12.8.2 Core Web Vitals budget auditor with free starter tier and zero-charge failed URLs.
 
 ## Contributing
 
