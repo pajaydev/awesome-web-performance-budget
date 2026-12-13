@@ -95,6 +95,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 - [grunt-perfbudget](https://github.com/tkadlec/grunt-perfbudget) - Grunt task for performance budgeting with WebPageTest.
 - [pwmetrics](https://github.com/paulirish/pwmetrics) - CLI for collecting Lighthouse metrics and asserting budgets (no longer maintained).
 - [Import Cost](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost) - VS Code extension that shows the size of imported packages inline.
+- [edgebudget](https://github.com/xudukongju/edgebudget) - Zero-dependency CLI and GitHub Action that enforces Cloudflare Workers gzip size and cold-start CPU budgets with per-package attribution.
 
 ### Measurement Tools
 
