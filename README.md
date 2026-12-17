@@ -105,6 +105,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 - [Yellow Lab Tools](https://yellowlab.tools/) - Online test to help speed up heavy web pages.
 - [lightest](https://lightest.app/) - Visualize your web performance against competitors.
 - [Perf Track](https://perf-track.web.app/) - Track framework performance at scale.
+- [SpokesX Video Bitrate Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - Free browser calculator for video payload budgets, bitrates, and codec file sizes without uploading files.
 
 ### Monitoring
 
