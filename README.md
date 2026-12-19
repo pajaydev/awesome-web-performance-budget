@@ -106,6 +106,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 - [lightest](https://lightest.app/) - Visualize your web performance against competitors.
 - [Perf Track](https://perf-track.web.app/) - Track framework performance at scale.
 - [SpokesX Video Bitrate Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - Free browser calculator for video payload budgets, bitrates, and codec file sizes without uploading files.
+- [SnapShrink Compress Image for Web](https://snapshrinktools.com/compress-image-for-website-speed-lcp) - Free browser-only batch image compressor (WebP 82%, 1600 px cap, up to 60 images) that cuts photo payload to fit a page-weight budget.
 
 ### Monitoring
 
