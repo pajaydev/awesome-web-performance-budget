@@ -112,6 +112,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 
 - [Perfume.js](https://zizzamia.github.io/perfume/) - Tiny web performance monitoring library that reports field data to your analytics tool.
 - [Falco](https://github.com/theodo/falco) - Open source dashboard to monitor, analyze and optimize your websites.
+- [Core Web Vitals Monitor](https://apify.com/datarelay/core-web-vitals-monitor) - Scheduled bulk LCP, INP and CLS checks from CrUX and Lighthouse with pass/fail against thresholds, usable within the free monthly credit of an Apify account.
 
 ### Bundle Analyzers
 
