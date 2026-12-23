@@ -108,6 +108,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 - [Perf Track](https://perf-track.web.app/) - Track framework performance at scale.
 - [SpokesX Video Bitrate Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - Free browser calculator for video payload budgets, bitrates, and codec file sizes without uploading files.
 
+- [fit-to-kb](https://github.com/wangds9299-debug/fit-to-kb) - Compress an image in the browser to fit a target file size (e.g. under 500 KB) at the highest quality that fits, with zero dependencies and no uploads.
 ### Monitoring
 
 - [Perfume.js](https://zizzamia.github.io/perfume/) - Tiny web performance monitoring library that reports field data to your analytics tool.
