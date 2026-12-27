@@ -96,6 +96,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 - [grunt-perfbudget](https://github.com/tkadlec/grunt-perfbudget) - Grunt task for performance budgeting with WebPageTest.
 - [pwmetrics](https://github.com/paulirish/pwmetrics) - CLI for collecting Lighthouse metrics and asserting budgets (no longer maintained).
 - [Import Cost](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost) - VS Code extension that shows the size of imported packages inline.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) - Run API, browser and load tests from YAML in CI and fail the job when response times exceed a limit, such as a p95 over 500 ms.
 
 ### Measurement Tools
 
